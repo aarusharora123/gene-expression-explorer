@@ -1,0 +1,11 @@
+name: gene-expression-explorer
+channels:
+    - defaults
+dependencies:
+  - python=3.14
+  - numpy
+  - pandas
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - jupyterlab
